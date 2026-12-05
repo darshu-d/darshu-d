@@ -35,6 +35,7 @@ Healthcare AI · Clinical & health data science · Survival / time-to-event anal
 
 ## 🏆 Highlights
 
+- 🎓 Employability Award, University of Galway (2026) recognised for professional development and career readiness
 - 🏅 1st place, AIU Anveshan International Students' Research Convention 2023-24
 - 🥇 Gold medal, SRMIST 14th Annual Research Day (2025)
 - 🎤 Paper presented at CIMA 2025 (International Conference on Computational Intelligence and Mathematical Applications)

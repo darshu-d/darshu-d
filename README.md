@@ -3,6 +3,7 @@
 Data professional and researcher working across statistics, machine learning, computer vision and IoT to turn data into decisions.
 
 🎓 MSc Health Data Science, University of Galway, Ireland (Second class honours)
+
 🎓 BCA Data Science, SRM Institute of Science and Technology, India (Distinction)
 
 ## 🔬 Research interests

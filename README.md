@@ -1,4 +1,4 @@
-# Hi, I'm Shivadarshini Sreekanth 👋
+# Hi, I'm Shivadarshini Sreekanth
 
 **Health data scientist** with a focus on clinical data science, survival analysis, machine learning and edge AI for healthcare.
 

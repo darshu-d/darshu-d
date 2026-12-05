@@ -1,182 +1,51 @@
-# 👋 Hi, I'm Shivadarshini Sreekanth
+# Hi, I'm Shivadarshini Sreekanth 👋
 
-🎓 **MSc Health Data Science — University of Galway, Ireland**
-🎓 **BCA Data Science — SRM Institute of Science and Technology, India**
+**Health data scientist** with a focus on clinical data science, survival analysis, machine learning and edge AI for healthcare.
 
-🔬 I am an aspiring researcher working at the intersection of **Healthcare Artificial Intelligence, Machine Learning, Computer Vision, Edge AI and Clinical Data Science**.
+🎓 MSc Health Data Science, University of Galway, Ireland
+🎓 BCA Data Science, SRM Institute of Science and Technology, India (CGPA 9.32/10)
 
-My interests centre on developing **efficient, interpretable and trustworthy AI systems for real-world healthcare applications**, with experience spanning clinical outcome analysis, survival modelling, predictive modelling, computer vision, IoT and edge intelligence.
+I'm interested in building **efficient, interpretable and trustworthy AI** for real-world healthcare: from clinical-trial analysis and risk prediction to computer vision and AI running on low-cost devices.
 
----
+## 🔬 Research interests
 
-## 🔬 Research Interests
+Healthcare AI · Clinical & health data science · Survival / time-to-event analysis · Machine learning & deep learning · Computer vision & medical imaging · Edge AI & IoT · Explainable & trustworthy AI · Multimodal learning
 
-* 🧠 Healthcare Artificial Intelligence
-* 🤖 Machine Learning & Deep Learning
-* 👁️ Computer Vision & Medical Image Analysis
-* 📡 Edge AI & IoT
-* 🧬 Clinical & Health Data Science
-* 📊 Survival & Time-to-Event Analysis
-* 🔎 Explainable AI
-* 🛡️ Trustworthy & Efficient AI
-* 🔗 Multimodal Learning
+## 🚀 Featured projects
 
----
+| Project | What it is | Tools |
+|---|---|---|
+| 🧪 **[Methods for Handling Multiple Outcomes in Health Data](https://github.com/darshu-d/MSc-Research-project-)**<br>*MSc dissertation* | SECOMBIT phase II melanoma trial (209 patients, 3 arms). Kaplan-Meier, Cox, win ratio, net benefit and multi-state models (stable → progression → death). PFS differed between arms (log-rank p = 0.021); win ratio arm C vs A 1.59. | R, survival, WinRatio, BuyseTest, msm |
+| 🩺 **[Clinical Decision Support Tool](https://github.com/darshu-d/clinical-decision-support-tool)** | Paediatric TB screening tool: enter clinical details and get the next test or final recommendation, with the path highlighted on a redrawn flowchart. Batch mode for CSV files. 47 tests. | Python, Jupyter, Streamlit, pytest |
+| 📊 **[DIG Heart Failure Trial Dashboard](https://github.com/darshu-d/dig-heart-failure-dashboard)** | Interactive dashboard for 6,800 trial patients: Kaplan-Meier curves, Cox regression, clinical outcomes and risk factors, with live filters. | R Shiny, survival, plotly |
+| 🌱 **[IoT Precision Irrigation & Leaf Disease Prediction](https://github.com/darshu-d/iot-precision-irrigation-disease-prediction)**<br>🏆 *1st place, AIU Anveshan 2023-24* | LoRa sensor network + KNN irrigation control on a Raspberry Pi, and leaf-disease detection exported to TFLite for edge devices. Prototype: MMNet 97.31% validation accuracy. Rebuild: MobileNetV2 92.7% test accuracy. | ESP32, LoRa, MQTT, Raspberry Pi, TensorFlow Lite |
+| 💧 **[Smart Hydroponic Tower with Greywater Reuse](https://github.com/darshu-d/smart-hydroponics-greywater)**<br>🥇 *Gold medal, SRMIST Research Day · CIMA 2025* | ESP8266 closed-loop control of pH and nutrients on UV-treated greywater, with sensor-fault detection. Simulated 30 days: pH in range 98.8%, about 91% less water than soil growing. Research paper under review. | ESP8266, MQTT, Python, scikit-learn, Streamlit |
+| 🛒 **[Retail Sales & Customer Analytics](https://github.com/darshu-d/retail-sales-customer-analytics)** | PostgreSQL database, 10 business questions in SQL (window functions, CTEs, RFM, cohorts), a Power BI model with DAX, and a Streamlit dashboard. | PostgreSQL, SQL, Power BI, Python |
 
-## 🧪 Current Research
+**Other work**
+- 🔬 **Automatic cell counting:** microscopy image pipeline (grayscale → Gaussian filter → adaptive threshold → contours → count). *Python, OpenCV*
+- 🧠 **Stroke prediction:** logistic regression, random forest and gradient boosting on 5,110 patients, compared on sensitivity, specificity and AUC.
 
-### Methods for Handling Multiple Outcomes in Health Data
+## 💻 Skills
 
-**MSc Dissertation | University of Galway**
+**Languages:** Python · R · SQL · C++
+**Statistics & health data science:** survival analysis (Kaplan-Meier, Cox) · multi-state models · win ratio · logistic regression · predictive modelling
+**Machine learning & computer vision:** scikit-learn · TensorFlow / Keras · TFLite · OpenCV · image classification
+**Edge AI & IoT:** ESP32 · ESP8266 · Raspberry Pi · Arduino · LoRa · MQTT
+**Data & visualisation:** PostgreSQL · R Shiny · Streamlit · Power BI · Tableau · Flutter · Firebase · Git
 
-Analysing data from the **SECOMBIT Phase II clinical trial** to investigate multiple clinical outcomes and disease progression.
+## 🏆 Highlights
 
-**Methods include:**
+- 🏅 1st place, AIU Anveshan International Students' Research Convention 2023-24
+- 🥇 Gold medal, SRMIST 14th Annual Research Day (2025)
+- 🎤 Paper presented at CIMA 2025 (International Conference on Computational Intelligence and Mathematical Applications)
+- 🏆 1st place, Sustainable AI for Agriculture Hackathon
+- 🥇 1st prize, VortexVista, TechZoom 2025
 
-* Kaplan-Meier Survival Analysis
-* Cox Proportional Hazards Models
-* Logistic Regression
-* Win Ratio
-* Net Benefit Analysis
-* Multi-State Models
-* Clinical outcome modelling in R
+## 🎯 Looking for
 
-The project explores patient trajectories from:
+Research and data science roles in **healthcare AI, clinical data science, medical imaging and edge intelligence**.
 
-**Stable Disease → Progression → Death**
+## 📫 Contact
 
-and investigates approaches beyond conventional single-endpoint clinical trial analysis.
-
----
-
-## 🚀 Other Research works & Projects
-
-### 🩺 Automatic Cell Counting Using Computer Vision
-
-Developed an automated microscopy image-analysis pipeline using:
-
-`Python` `OpenCV` `NumPy` `Computer Vision`
-
-Workflow:
-
-**Grayscale → Gaussian Filtering → Adaptive Thresholding → Contour Detection → Automated Cell Counting**
-
----
-
-### 🧠 Stroke Prediction Modelling
-
-Developed and compared predictive models for stroke risk using a dataset of **5,110 patients**.
-
-Models:
-
-* Logistic Regression
-* Random Forest
-* Gradient Boosting
-
-Evaluation:
-
-`Accuracy` `Sensitivity` `Specificity` `AUC`
-
----
-
-### 📊 Interactive Clinical Trial Dashboard
-
-Built an interactive **R Shiny healthcare analytics application** for exploring:
-
-* Patient characteristics
-* Treatment groups
-* Kaplan-Meier survival curves
-* Cox regression results
-* Clinical outcomes
-* Risk factors
-
-Technologies:
-
-`R` `R Shiny` `Survival Analysis` `Clinical Trial Analytics`
-
----
-
-### 🌱 IoT-Driven Smart Precision Irrigation & Disease Prediction
-
-Developed an integrated **AI + IoT + Edge AI system** combining environmental sensing, automated irrigation and computer-vision-based disease detection.
-
-Technologies:
-
-`ESP32-CAM` `Raspberry Pi` `LoRa` `MQTT` `TensorFlow Lite` `Deep Learning`
-
-Developed an MMNet image-classification model achieving approximately **97.31% test accuracy** and deployed the model to resource-constrained edge devices.
-
----
-
-### 💧 Hydroponics Meets Greywater
-
-Designed an intelligent closed-loop hydroponic system combining IoT sensing, automated control and real-time environmental monitoring.
-
-Technologies:
-
-`NodeMCU` `MQTT` `Flutter` `IoT Sensors` `Automation`
-
-Research manuscript currently **under review**.
-
----
-
-## 💻 Technical Skills
-
-### Programming
-
-`Python` `R` `C++`
-
-### Machine Learning & AI
-
-`Classification` `Regression` `Predictive Modelling` `Deep Learning`
-`Feature Analysis` `Model Evaluation` `TensorFlow Lite`
-
-### Computer Vision
-
-`OpenCV` `NumPy` `Image Processing` `Image Classification`
-`Adaptive Thresholding` `Contour Detection`
-
-### Health Data Science & Statistics
-
-`Logistic Regression` `Survival Analysis` `Kaplan-Meier`
-`Cox Proportional Hazards` `Multi-State Modelling` `Win Ratio`
-
-### Edge AI & IoT
-
-`ESP32` `ESP8266` `ESP32-CAM` `Raspberry Pi`
-`Arduino` `NodeMCU` `LoRa` `MQTT`
-
-### Visualisation & Applications
-
-`R Shiny` `Power BI` `Tableau` `Flutter` `Firebase`
-
----
-
-## 🏆 Research Highlights
-
-🏅 **International Winner — AIU Anveshan International Students Research Convention**
-
-🥇 **Gold Medal — SRMIST Annual Research Day**
-
-🏆 **1st Place — Sustainable AI for Agriculture Hackathon**
-
-🥇 **1st Prize — VortexVista, TechZoom 2025**
-
-🎤 **Research Presenter — CIMA 2025 International Conference**
-
----
-
-## 🎯 Current Goal
-
-I am currently exploring **Research opportunities in Healthcare AI, Machine Learning, Computer Vision, Edge AI and intelligent healthcare systems**.
-
-I am particularly interested in research involving:
-
-**AI for Healthcare • Clinical AI • Medical Imaging • Multimodal AI • Explainable AI • Edge Intelligence • Trustworthy AI**
-
----
-
-## 📫 Connect With Me
-
-📧 **Email:** [shivadarshini28@gmail.com](mailto:shivadarshini28@gmail.com)
-💼 **LinkedIn:** [linkedin.com/in/shiva-darshini](https://www.linkedin.com/in/shiva-darshini/)
+📧 [shivadarshini28@gmail.com](mailto:shivadarshini28@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/shiva-darshini/)

@@ -1,11 +1,9 @@
 # Hi, I'm Shivadarshini Sreekanth
 
-**Health data scientist** with a focus on clinical data science, survival analysis, machine learning and edge AI for healthcare.
+Data professional and researcher working across statistics, machine learning, computer vision and IoT to turn data into decisions.
 
-🎓 MSc Health Data Science, University of Galway, Ireland
-🎓 BCA Data Science, SRM Institute of Science and Technology, India (CGPA 9.32/10)
-
-I'm interested in building **efficient, interpretable and trustworthy AI** for real-world healthcare: from clinical-trial analysis and risk prediction to computer vision and AI running on low-cost devices.
+🎓 MSc Health Data Science, University of Galway, Ireland (Second class honours)
+🎓 BCA Data Science, SRM Institute of Science and Technology, India (Distinction)
 
 ## 🔬 Research interests
 

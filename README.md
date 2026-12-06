@@ -1,4 +1,4 @@
-# Hi there, I'm Shivadarshini 👋
+# Hi there, I'm Shivadarshini 
 
 I'm a Data Science graduate with an MSc in Health Data Science from the University of Galway and a BCA in Data Science from SRM Institute of Science and Technology. I love turning raw data into clear, actionable insights, from statistics and machine learning to computer vision and IoT.
 

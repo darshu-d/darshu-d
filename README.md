@@ -1,51 +1,25 @@
-# Hi, I'm Shivadarshini Sreekanth
+# Hi there, I'm Shivadarshini 👋
 
-Data professional and researcher working across statistics, machine learning, computer vision and IoT to turn data into decisions.
+I'm a Data Science graduate with an MSc in Health Data Science from the University of Galway and a BCA in Data Science from SRM Institute of Science and Technology. I love turning raw data into clear, actionable insights, from statistics and machine learning to computer vision and IoT.
 
-🎓 MSc Health Data Science, University of Galway, Ireland (Second class honours)
+I'm someone who fully commits to whatever I take on. I've given every role and project my full focus from start to finish, which has led to winning research competitions and hackathons.
 
-🎓 BCA Data Science, SRM Institute of Science and Technology, India (Distinction)
+I'm now looking for an opportunity to prove myself as a Data Analyst, Data Scientist, or Researcher, and I'm ready to put in the work to grow with the team.
 
-## 🔬 Research interests
+Let's connect and build something meaningful with data! 🚀
 
-Healthcare AI · Clinical & health data science · Survival / time-to-event analysis · Machine learning & deep learning · Computer vision & medical imaging · Edge AI & IoT · Explainable & trustworthy AI · Multimodal learning
+## 💻 Tech Stack
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white) ![R Shiny](https://img.shields.io/badge/R_Shiny-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
-## 🚀 Featured projects
+## 📊 GitHub Stats
+<p align="center">
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=darshu-d&theme=react-dark" alt="GitHub Activity Graph">
+  </a>
+</p>
 
-| Project | What it is | Tools |
-|---|---|---|
-| 🧪 **[Methods for Handling Multiple Outcomes in Health Data](https://github.com/darshu-d/MSc-Research-project-)**<br>*MSc dissertation* | SECOMBIT phase II melanoma trial (209 patients, 3 arms). Kaplan-Meier, Cox, win ratio, net benefit and multi-state models (stable → progression → death). PFS differed between arms (log-rank p = 0.021); win ratio arm C vs A 1.59. | R, survival, WinRatio, BuyseTest, msm |
-| 🩺 **[Clinical Decision Support Tool](https://github.com/darshu-d/clinical-decision-support-tool)** | Paediatric TB screening tool: enter clinical details and get the next test or final recommendation, with the path highlighted on a redrawn flowchart. Batch mode for CSV files. 47 tests. | Python, Jupyter, Streamlit, pytest |
-| 📊 **[DIG Heart Failure Trial Dashboard](https://github.com/darshu-d/dig-heart-failure-dashboard)** | Interactive dashboard for 6,800 trial patients: Kaplan-Meier curves, Cox regression, clinical outcomes and risk factors, with live filters. | R Shiny, survival, plotly |
-| 🌱 **[IoT Precision Irrigation & Leaf Disease Prediction](https://github.com/darshu-d/iot-precision-irrigation-disease-prediction)**<br>🏆 *1st place, AIU Anveshan 2023-24* | LoRa sensor network + KNN irrigation control on a Raspberry Pi, and leaf-disease detection exported to TFLite for edge devices. Prototype: MMNet 97.31% validation accuracy. Rebuild: MobileNetV2 92.7% test accuracy. | ESP32, LoRa, MQTT, Raspberry Pi, TensorFlow Lite |
-| 💧 **[Smart Hydroponic Tower with Greywater Reuse](https://github.com/darshu-d/smart-hydroponics-greywater)**<br>🥇 *Gold medal, SRMIST Research Day · CIMA 2025* | ESP8266 closed-loop control of pH and nutrients on UV-treated greywater, with sensor-fault detection. Simulated 30 days: pH in range 98.8%, about 91% less water than soil growing. Research paper under review. | ESP8266, MQTT, Python, scikit-learn, Streamlit |
-| 🛒 **[Retail Sales & Customer Analytics](https://github.com/darshu-d/retail-sales-customer-analytics)** | PostgreSQL database, 10 business questions in SQL (window functions, CTEs, RFM, cohorts), a Power BI model with DAX, and a Streamlit dashboard. | PostgreSQL, SQL, Power BI, Python |
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=darshu-d&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-**Other work**
-- 🔬 **Automatic cell counting:** microscopy image pipeline (grayscale → Gaussian filter → adaptive threshold → contours → count). *Python, OpenCV*
-- 🧠 **Stroke prediction:** logistic regression, random forest and gradient boosting on 5,110 patients, compared on sensitivity, specificity and AUC.
-
-## 💻 Skills
-
-**Languages:** Python · R · SQL · C++
-**Statistics & health data science:** survival analysis (Kaplan-Meier, Cox) · multi-state models · win ratio · logistic regression · predictive modelling
-**Machine learning & computer vision:** scikit-learn · TensorFlow / Keras · TFLite · OpenCV · image classification
-**Edge AI & IoT:** ESP32 · ESP8266 · Raspberry Pi · Arduino · LoRa · MQTT
-**Data & visualisation:** PostgreSQL · R Shiny · Streamlit · Power BI · Tableau · Flutter · Firebase · Git
-
-## 🏆 Highlights
-
-- 🎓 Employability Award, University of Galway (2026) recognised for professional development and career readiness
-- 🏅 1st place, AIU Anveshan International Students' Research Convention 2023-24
-- 🥇 Gold medal, SRMIST 14th Annual Research Day (2025)
-- 🎤 Paper presented at CIMA 2025 (International Conference on Computational Intelligence and Mathematical Applications)
-- 🏆 1st place, Sustainable AI for Agriculture Hackathon
-- 🥇 1st prize, VortexVista, TechZoom 2025
-
-## 🎯 Looking for
-
-Research and data science roles in **healthcare AI, clinical data science, medical imaging and edge intelligence**.
-
-## 📫 Contact
-
-📧 [shivadarshini28@gmail.com](mailto:shivadarshini28@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/shiva-darshini/)
+## 🌐 Socials
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiva-darshini/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivadarshini28@gmail.com)
